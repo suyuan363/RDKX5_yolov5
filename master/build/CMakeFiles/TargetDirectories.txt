@@ -1,0 +1,7 @@
+/home/sunrise/rdk_model_zoo-main/demos/detect/test/build/CMakeFiles/main.dir
+/home/sunrise/rdk_model_zoo-main/demos/detect/test/build/CMakeFiles/edit_cache.dir
+/home/sunrise/rdk_model_zoo-main/demos/detect/test/build/CMakeFiles/rebuild_cache.dir
+/home/sunrise/rdk_model_zoo-main/demos/detect/test/build/CMakeFiles/list_install_components.dir
+/home/sunrise/rdk_model_zoo-main/demos/detect/test/build/CMakeFiles/install.dir
+/home/sunrise/rdk_model_zoo-main/demos/detect/test/build/CMakeFiles/install/local.dir
+/home/sunrise/rdk_model_zoo-main/demos/detect/test/build/CMakeFiles/install/strip.dir
